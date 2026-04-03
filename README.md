@@ -32,7 +32,7 @@ Selain itu, sistem juga menyediakan dua mode kontrol, yaitu mode sensor dan mode
 
 ## Board Schematic 
 
-![Board Schematic](schematic.jpg)
+![Board Schematic](schematic.jpeg)
 
 ### Penjelasan  
 Rangkaian menggunakan ESP32-C3 Mini sebagai pengendali utama yang terhubung dengan tiga LED dan satu sensor MQ-2. Setiap LED berfungsi sebagai indikator level gas dengan warna dan pin yang berbeda. Sensor MQ-2 digunakan untuk mendeteksi kadar gas di lingkungan dan mengirimkan data ke ESP32-C3 Mini.
